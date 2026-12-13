@@ -1,6 +1,8 @@
 # Celeb Workout — brand guidelines
 
-**Authoritative.** Supplied by the owner. Where this file and any earlier
+> **Scope.** Keep this reference for channel identity and legacy designs. For documentary titles, chapter structure, motion, sound and covers use the [Rocky breakdown](../../playbook/EDITING_CRAFT.md) and [current brief](../../FINAL_ASSEMBLY_PROMPT.md). They take precedence over the fixed templates below.
+
+**Channel identity.** Supplied by the owner. Where this file and any earlier
 sampling of `library/brand/channel_banner.png` disagree, **this file wins** —
 the banner is a compressed JPEG and the values read off it were approximations.
 
@@ -101,9 +103,9 @@ mixed outline styles, more than one script font.
 
 ---
 
-## Thumbnails
+## Legacy thumbnail templates
 
-Three elements, always: one dominant person, one short headline, one red label.
+These older templates pair a dominant person with a short headline and a red label.
 
 - **A — profile:** WORKOUT & DIET PLAN + red label with the name
 - **B — transformation:** TRAIN LIKE + red label with the character
@@ -116,13 +118,13 @@ phone size. No script type unless a small accent.
 
 ---
 
-## Motion
+## Legacy motion templates
 
 **Intro, under four seconds:** black-and-white celebrity image → red arc wipes
 across → image resolves to colour → CELEB WORKOUT wordmark → script accent
 writes on → hard cut into the story.
 
-**Four repeatable chapters:** THE ROLE · THE WORKOUT · THE DIET · THE RESULTS.
+**Legacy four-chapter example** — THE ROLE · THE WORKOUT · THE DIET · THE RESULTS.
 Anton over black with a red number or red vertical bar.
 
 **Exercise cards:** name in Archivo Black, sets and reps in Anton, explanation
@@ -170,7 +172,7 @@ colour.
 
 ---
 
-## Non-negotiable
+## Legacy campaign consistency
 
 Same red, same three families, same two thumbnail structures, every upload.
 Never more than two families in one frame. Script stays decorative. One
