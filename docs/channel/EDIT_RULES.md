@@ -1,3 +1,5 @@
+> **Historical review notes.** Use the [current production brief](../../FINAL_ASSEMBLY_PROMPT.md) for new episodes. Older clip limits and style prescriptions are historical. Verify rights independently.
+
 # Edit rules — from the owner's review of the MrBeast film
 
 Verbatim verdict: *"I thought it was pretty awful. I would never watch that

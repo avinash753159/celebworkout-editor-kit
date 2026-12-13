@@ -1,3 +1,5 @@
+> **Historical review notes.** Use the [current production brief](../../FINAL_ASSEMBLY_PROMPT.md) for new episodes. Older clip limits and style prescriptions are historical. Verify rights independently.
+
 # Copyright rules — binding on every Celeb Workout film
 
 These are the owner's rules, stated verbatim, twice, on 3 August 2026. They are

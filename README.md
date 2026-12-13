@@ -1,15 +1,10 @@
 # Celeb Workout — Editor Kit
 
-Everything you need to re-cut and improve the Celeb Workout YouTube episodes.
-The channel makes 15–25 minute "Train Like ___" documentaries: the celebrity and
-their trainer tell the story in their own recorded words, a narrator bridges,
-and full-frame graphics carry the numbers (sets, reps, diet).
+**New episodes and creative recuts** follow [Maybe Next Year, Michael](playbook/EDITING_CRAFT.md), the 9:27 Jordan and Detroit documentary. Start with the [current production brief](FINAL_ASSEMBLY_PROMPT.md) and [playbook](playbook/README.md).
 
-## Your job
+Open on the training problem, use real voices and relevant archive, investigate a surprising detail and pay it off on screen. Plan around 8–10 minutes when earned. Score the emotion of each scene. Deliver an MP4, upload kit and editable project. Older builds and scripts below are implementation references.
 
-Take the cuts below that are ready, and make them better. Start with the
-**"Ready to improve"** table. For each film, watch the review cut, read the
-notes, then rebuild.
+The [celebvid skill](.claude/skills/celebvid/SKILL.md) starts new builds. The Drive table below tracks earlier review projects.
 
 ## The videos (Google Drive)
 
@@ -41,52 +36,6 @@ All footage lives in one Drive folder: **[Videos to Edit](https://drive.google.c
 How to open a package (Premiere XML or After Effects `.jsx`):
 [`docs/delivery/README.md`](docs/delivery/README.md).
 
-## Final assembly prompt (current workflow, 2026-11-21)
-
-**[`FINAL_ASSEMBLY_PROMPT.md`](FINAL_ASSEMBLY_PROMPT.md)** is the prompt to paste into Claude Code for the final cut.
-
-1. Build the first cut (`SKILL.md` here + the ytceleb repo).
-2. Upload it to YouTube as **unlisted**; in Studio > Copyright, trim out every claimed segment.
-3. Download the edited version and run the prompt on it. It bridges every removed segment so the story still flows.
-
-It also carries the verified tool list (stars checked 2026-11-21), the pronunciation check, the 15-25 min length gate, cut/music/transition rules, Shorts, SEO packaging, the full QC gate, and delivery rules.
-**Owner override:** the music bed replaces the old "NO MUSIC BED" ruling (now updated in `SKILL.md` too).
-
-**Playbook (identical in both repos):** [`playbook/README.md`](playbook/README.md) has the weekly flow (3 films + Shorts), the SEO title/description template, pre- and post-publish evals, and the learning loop. [`playbook/EDITING_CRAFT.md`](playbook/EDITING_CRAFT.md) covers cuts that breathe, music matched to the words, transitions and graphics. [`playbook/TOOLS.md`](playbook/TOOLS.md) says what each tool is good for and when to use it. [`growth/`](growth/) holds the weekly tracker and the history that shows whether we are improving.
-
-
-## How a video is made — read in this order
-
-1. **[`.claude/skills/celebvid/SKILL.md`](.claude/skills/celebvid/SKILL.md)** — the full playbook.
-   Start at **§0 The Standing Rulings** (every rule cost a rejected cut), then
-   **RUN IT** (the 10-step pipeline). If you use Claude Code, this file is
-   picked up automatically as the `/celebvid` skill when you open this repo.
-2. **[`docs/channel/EDIT_RULES.md`](docs/channel/EDIT_RULES.md)** — the owner's edit rules from review.
-3. **[`docs/channel/COPYRIGHT_RULES.md`](docs/channel/COPYRIGHT_RULES.md)** and
-   **[`docs/delivery/COPYRIGHT_REVIEW_ALL_FILMS.md`](docs/delivery/COPYRIGHT_REVIEW_ALL_FILMS.md)** — clip limits and where each film stands.
-4. **[`docs/channel/BRAND.md`](docs/channel/BRAND.md)** + `brand/` — fonts (Anton, Archivo) and brand kit.
-5. **`reference/jordan_v1/OWNER_EDITS.txt`** — every instruction the owner gave on one film, and what changed. The best single picture of what "good" means here.
-
-### The pipeline in one screen
-
-| Step | What | Reference script |
-|---|---|---|
-| 0 | Write the brief (which person, era, second voice) | `BRIEF.md` |
-| 1 | Harvest long-form interviews — speech, not b-roll | `fetch_talk.py` |
-| 2 | Transcribe everything | `src_transcribe.py` |
-| 3 | Mine the subject's own quotes ("bites") | `bites.py` |
-| 4 | Write the script around the bites | `script.md`, `quotes.json` |
-| 5 | Prove every bite against its audio | `cut_bites.py` |
-| 6 | Narration — Kokoro `am_michael` (local, free) | `tts6.py` / `voice.py` |
-| 7 | Picture — real footage first | `build5.py` |
-| 8 | Photographs pinned to names and eras | `fetch_images.py`, `cues.py` |
-| 9 | Graphics — HyperFrames glass cards | `reference/jordan_v1_hyperframes/` |
-| 10 | Render, then **watch it** and QC | `card_qc.py`, `contact_sheet.py` |
-
-Hard rules that keep coming back: **music bed per `FINAL_ASSEMBLY_PROMPT.md` (owner override 2026-11-21; was no music bed)**, Kokoro voice only, pictures
-must match the name/era being spoken, no burned-in third-party channel graphics,
-every quote verified against the source audio.
-
 ## What's in this repo
 
 ```
@@ -107,3 +56,13 @@ Older automated pipeline (v1–v11 era): <https://github.com/avinash753159/ytcel
   same files are in this repo under `reference/`.
 - No API keys are included. Narration uses Kokoro, which needs none.
 - Footage and renders are **not** in git — they are on Drive.
+
+## Previous instructions for older projects
+
+These links retain the complete earlier text, including technical fixes. The current production brief governs new cuts.
+
+- [FINAL_ASSEMBLY_PROMPT.md](https://github.com/avinash753159/celebworkout-editor-kit/blob/157df91ed524e8ba50efeef1f0535c959246c507/FINAL_ASSEMBLY_PROMPT.md)
+- [playbook/EDITING_CRAFT.md](https://github.com/avinash753159/celebworkout-editor-kit/blob/157df91ed524e8ba50efeef1f0535c959246c507/playbook/EDITING_CRAFT.md)
+- [playbook/README.md](https://github.com/avinash753159/celebworkout-editor-kit/blob/157df91ed524e8ba50efeef1f0535c959246c507/playbook/README.md)
+- [README.md](https://github.com/avinash753159/celebworkout-editor-kit/blob/157df91ed524e8ba50efeef1f0535c959246c507/README.md)
+- [.claude/skills/celebvid/SKILL.md](https://github.com/avinash753159/celebworkout-editor-kit/blob/157df91ed524e8ba50efeef1f0535c959246c507/.claude/skills/celebvid/SKILL.md)
