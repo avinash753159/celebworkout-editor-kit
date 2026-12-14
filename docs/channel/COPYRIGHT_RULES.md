@@ -1,4 +1,4 @@
-> **Historical review notes.** Use the [current production brief](../../FINAL_ASSEMBLY_PROMPT.md) for new episodes. Older clip limits and style prescriptions are historical. Verify rights independently.
+> **Historical record.** The dated clip limits and instructions below describe earlier projects. For current films, follow the [production brief](../../FINAL_ASSEMBLY_PROMPT.md) and [copyright review](../../playbook/COPYRIGHT_REVIEW.md). Verify rights and check the actual upload regardless of clip length.
 
 # Copyright rules — binding on every Celeb Workout film
 

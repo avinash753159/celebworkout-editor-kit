@@ -1,3 +1,5 @@
+> **Historical record.** The dated clip limits and instructions below describe earlier projects. For current films, follow the [production brief](../../FINAL_ASSEMBLY_PROMPT.md) and [copyright review](../../playbook/COPYRIGHT_REVIEW.md). Verify rights and check the actual upload regardless of clip length.
+
 # Copyright review — all films
 
 The owner's three binding clip rules (`docs/COPYRIGHT_RULES.md`, 3 August 2026):
