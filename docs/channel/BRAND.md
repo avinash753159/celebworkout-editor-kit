@@ -1,6 +1,6 @@
 # Celeb Workout — brand guidelines
 
-> **Scope.** Keep this reference for channel identity and legacy designs. For documentary titles, chapter structure, motion, sound and covers use the [Rocky breakdown](../../playbook/EDITING_CRAFT.md) and [current brief](../../FINAL_ASSEMBLY_PROMPT.md). They take precedence over the fixed templates below.
+> **Scope.** Keep this reference for channel identity and legacy designs. For documentary titles, chapter structure, motion, sound and covers use the [Phelps breakdown](../../playbook/EDITING_CRAFT.md) and [current brief](../../FINAL_ASSEMBLY_PROMPT.md). They take precedence over the fixed templates below.
 
 **Channel identity.** Supplied by the owner. Where this file and any earlier
 sampling of `library/brand/channel_banner.png` disagree, **this file wins** —

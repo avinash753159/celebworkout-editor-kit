@@ -1,8 +1,8 @@
 # Celeb Workout — Editor Kit
 
-**Start here for new episodes and creative recuts.** Follow [The Price Sylvester Stallone Paid to Become Rocky](playbook/EDITING_CRAFT.md), the 23:57 documentary. Read the [production brief](FINAL_ASSEMBLY_PROMPT.md) and [playbook](playbook/README.md).
+**Start here for new episodes and creative recuts.** Study [Michael Phelps — The Last Stroke (Cinematic Mix)](playbook/EDITING_CRAFT.md) (19:33). Read the [production brief](FINAL_ASSEMBLY_PROMPT.md) and [playbook](playbook/README.md).
 
-Plan around 22–27 minutes when the story earns it. Start inside a real training problem, let the people who lived it speak, and bring back an early image with a different meaning. Use ElevenLabs Brian for the narrator, authentic interviews, purposeful picture and sound transitions and an emotional score that knows when to stop. Deliver the MP4, upload kit and editable project. Older projects and scripts below are implementation references.
+Open with a puzzle the viewer can see. Phelps won when he couldn’t see the wall and lost when he could. Build a roughly 20-minute story with ElevenLabs Brian, firsthand voices and a score that rises between lines, drops away at the turning point and returns with a different feeling. Let the evidence set the length. Deliver the finished MP4, upload kit and editable project. Older projects and scripts below are implementation references.
 
 The [celebvid skill](.claude/skills/celebvid/SKILL.md) starts new builds. The Drive table below tracks earlier review projects.
 
@@ -58,6 +58,8 @@ Older automated pipeline (v1–v11 era): <https://github.com/avinash753159/ytcel
 - Keep source media and exports outside git. The Drive links above cover earlier projects.
 
 ## Previous instructions for older projects
+
+The previous Stallone [brief](https://github.com/avinash753159/celebworkout-editor-kit/blob/e99b794412e3cb4f9f49f006fbb4e8170f1fc389/FINAL_ASSEMBLY_PROMPT.md) and [cut breakdown](https://github.com/avinash753159/celebworkout-editor-kit/blob/e99b794412e3cb4f9f49f006fbb4e8170f1fc389/playbook/EDITING_CRAFT.md) are preserved for reference.
 
 The shorter Jordan documentary remains available as an [earlier brief](https://github.com/avinash753159/celebworkout-editor-kit/blob/d29e3705f7c311995b2288f4134b1ad2ef35a289/FINAL_ASSEMBLY_PROMPT.md) and [cut breakdown](https://github.com/avinash753159/celebworkout-editor-kit/blob/d29e3705f7c311995b2288f4134b1ad2ef35a289/playbook/EDITING_CRAFT.md).
 
